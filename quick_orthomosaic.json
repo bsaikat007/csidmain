@@ -1,0 +1,23 @@
+{
+  "processing_date": "2026-04-20T13:05:19",
+  "num_images": 2,
+  "camera_model": {
+    "fx": 1212.1212121212122,
+    "fy": 1212.1212121212122,
+    "cx": 400.0,
+    "cy": 300.0,
+    "type": "Pinhole"
+  },
+  "coordinate_system": {
+    "epsg": 32633,
+    "zone": 33,
+    "hemisphere": "N"
+  },
+  "gsd_meters": 0.1,
+  "output_bounds": {
+    "left": 499970.0000000013,
+    "bottom": 4982920.400226552,
+    "right": 500046.55121223687,
+    "top": 4982980.400248
+  }
+}

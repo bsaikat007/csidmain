@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <GroundOverlay>
+    <name>Drone Orthomosaic</name>
+    <description>Orthomosaic from drone imagery</description>
+    <Icon>
+      <href>quick_orthomosaic.tif</href>
+    </Icon>
+    <LatLonBox>
+      <north>45.00027005647272</north>
+      <south>44.999729941545944</south>
+      <east>15.00059063954668</east>
+      <west>14.999619365015938</west>
+    </LatLonBox>
+  </GroundOverlay>
+</kml>

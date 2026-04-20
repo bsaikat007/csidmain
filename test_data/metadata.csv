@@ -1,0 +1,5 @@
+image_path,latitude,longitude,altitude,yaw,pitch,roll
+test_image_000.jpg,45.0,15.0,50.0,0,-90,0
+test_image_001.jpg,45.0,15.0005,50.0,0,-90,0
+test_image_002.jpg,45.0005,15.0,50.0,0,-90,0
+test_image_003.jpg,45.0005,15.0005,50.0,0,-90,0

@@ -1,0 +1,14 @@
+numpy>=1.21.0
+opencv-python>=4.5.0
+scipy>=1.7.0
+rasterio>=1.2.0
+pyproj>=3.1.0
+pillow>=8.3.0
+exifread>=3.0.0
+
+# For CUDA acceleration (install with CUDA support):
+# PyTorch with CUDA: https://pytorch.org/get-started/locally/
+# Example for CUDA 12.1: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+
+# Optional CuPy for GPU arrays:
+# pip install cupy-cuda12x  (replace 12x with your CUDA version)
